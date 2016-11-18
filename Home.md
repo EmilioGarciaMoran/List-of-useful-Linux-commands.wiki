@@ -11,6 +11,7 @@
 **ps -auxl** Lists active processes in a readable way
 **rm -rfv** removes recursively, in a forced way (no asking first) and provides verbose explanation
 **rmdir --ignore-fail-on-non-empty** removes directories even if not empty
+**sed** standard editor of text files from command line. Works with regexp. 
 **tac** provides the contents of a file in reverse order
 **top** lists active processes by top priority
 **userdel nobdy** it will delete user nobdy  
