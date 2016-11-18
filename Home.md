@@ -15,6 +15,7 @@
 **top** lists active processes by top priority
 **userdel nobdy** it will delete user nobdy  
 **usermod** it may change a user profile in various ways,as for example in order to set an expiry date of the account or cause it to get locked, change the account name.......
+**whatis** provides a one line description of a command
 **whereis** looks for binaries and man pages. Output some more extensive than which
 **which** easy way to look for programs (binaries). Related to whereis
 **who** shows who is logged into the system  
