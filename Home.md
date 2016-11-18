@@ -20,6 +20,7 @@
 **whereis** looks for binaries and man pages. Output some more extensive than which
 **which** easy way to look for programs (binaries). Related to whereis
 **who** shows who is logged into the system  
+**wget** more powerful downloader. Supports http;https;ftp
 
 
 
