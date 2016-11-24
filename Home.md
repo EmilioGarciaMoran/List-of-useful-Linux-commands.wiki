@@ -9,6 +9,8 @@
 **last** shows a history of the users that have logged in, including system time when they logged in and out
 **locate looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes  
 **ls** it will list files and directories at the current directory, but usually better to format the output as ls -alt or pipe it into **more** to get long output in page batches. 
+**passwd** it may check or change our own password or other users. passwd -S user checks the user's paassed; passwd -Sa displays status for all accounts. 
+
 **ping** used in conjunction with a domain name, it sends a standard test message to check if the site is alive and, if so, how long it takes return communication.
   
 **ps -auxl** Lists active processes in a readable way
