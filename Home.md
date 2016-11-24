@@ -3,6 +3,7 @@
 **adduser sbdy** it will create sbdy as new user 
 ** find Find files -type f or directories -type f, recursively from current location. Specify search start point as appropriate as find / -iname '*.mp3'. Option -iname looks for name as specified. -ctime 7 searches for 7 days before. 
 **cat** provides to the output the contents of a file. Related to **tac**
+**cron** ejeccuta de forma períodica  líneas del archivo crontab. Especifica codificado períodos o fechas y hace correr una ruta usuario línea de script
 **finger** provides  information  on all users or a specific user if passed as parameter
 **groupadd mice** it will add a new group called **mice**  
 **last** shows a history of the users that have logged in, including system time when they logged in and out
@@ -11,7 +12,10 @@
 **ps -auxl** Lists active processes in a readable way
 **rm -rfv** removes recursively, in a forced way (no asking first) and provides verbose explanation
 **rmdir --ignore-fail-on-non-empty** removes directories even if not empty
+**scp** copies files between machines. See ssh. 
 **sed** standard editor of text files from command line. Works with regexp. 
+**sftp** protocol to transfer files between machines. See ssh
+**ssh** it may mean secure or super shell, access gate to remote execution of commands. See scp, sftp
 **tac** provides the contents of a file in reverse order
 **top** lists active processes by top priority
 **userdel nobdy** it will delete user nobdy  
