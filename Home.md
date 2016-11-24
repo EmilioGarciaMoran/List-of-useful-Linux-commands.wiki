@@ -1,10 +1,11 @@
 # Welcome to the List-of-useful-Linux-commands wiki!
 #In alphabetical order
 **adduser sbdy** it will create sbdy as new user 
-** find Find files -type f or directories -type f, recursively from current location. Specify search start point as appropriate as find / -iname '*.mp3'. Option -iname looks for name as specified. -ctime 7 searches for 7 days before. 
+
 **cat** provides to the output the contents of a file. Related to **tac**
 **cron** ejeccuta de forma períodica  líneas del archivo crontab. Especifica codificado períodos o fechas y hace correr una ruta usuario línea de script
-**finger** provides  information  on all users or a specific user if passed as parameter
+** find** Find files -type f or directories -type f, recursively from current location. Specify search start point as appropriate as find / -iname '*.mp3'. Option -iname looks for name as specified. -ctime 7 searches for 7 days before. 
+**finger** provides  information  on all users or a specific user if passed as parameter. Useful as finger -s or finger -l user. finger -p hides information in .plan .project and .pgp
 **groupadd mice** it will add a new group called **mice**  
 **last** shows a history of the users that have logged in, including system time when they logged in and out
 **locate looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes  
