@@ -4,6 +4,7 @@
 
 **cat** provides to the output the contents of a file. Related to **tac**
 **cron** ejeccuta de forma períodica  líneas del archivo crontab. Especifica codificado períodos o fechas y hace correr una ruta usuario línea de script
+**du** disk usage. Shows which directories or files take the disk space. It can be piped to sort by size. 
 ** find** Find files -type f or directories -type f, recursively from current location. Specify search start point as appropriate as find / -iname '*.mp3'. Option -iname looks for name as specified. -ctime 7 searches for 7 days before. 
 **finger** provides  information  on all users or a specific user if passed as parameter. Useful as finger -s or finger -l user. finger -p hides information in .plan .project and .pgp
 **groupadd mice** it will add a new group called **mice**  
