@@ -3,6 +3,8 @@
 **alias** without arguments lists current replacements. alias original='new string'. Makes frequent long commands easier.
 
 **adduser sbdy** it will create sbdy as new user 
+**apt-get install remove autoremove purge** installs a package, or removes with dependencies but conf files need purging
+
 **apropos** shows the entrances of man for the key term passed as argument to apropos command
 **cat** provides to the output the contents of a file. Related to **tac**
 **cal** prints an ASCII calendar of the current month if no arguments are provided.
