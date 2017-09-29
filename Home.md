@@ -1,5 +1,7 @@
 # Welcome to the List-of-useful-Linux-commands wiki!
 #In alphabetical order
+
+
 **alias** without arguments lists current replacements. alias original='new string'. Makes frequent long commands easier.
 
 
@@ -77,7 +79,11 @@
 
  
 **sftp** protocol to transfer files between machines. See ssh
+
+
 **ssh** it  means secure  shell, access gate to remote execution of commands. See scp, sftp. Session ends by exit, logout or ctrl+d
+
+
 **tac** provides the contents of a file in reverse order
 **top** lists active processes by top priority, showing memory and cpu usage. 
 
@@ -87,8 +93,11 @@
 **whatis** provides a one line description of a command
 
 **whereis** looks for binaries and man pages. Output some more extensive than which
+
 **which** easy way to look for programs (binaries). Related to whereis
+
 **who** shows who is logged into the system  
+
 **wget** more powerful downloader. Supports http;https;ftp. Big advantage over downloading from a web page and right clicking the link is that using wget and pasting the url to the file at a point of the directory tree we already have the downloaded file in the location that we prefer
 
 
