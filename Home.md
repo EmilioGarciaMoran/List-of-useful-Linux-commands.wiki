@@ -8,6 +8,8 @@
 
 **apropos** shows the entrances of man for the key term passed as argument to apropos command
 **cat** provides to the output the contents of a file. Related to **tac**
+
+
 **cal** prints an ASCII calendar of the current month if no arguments are provided.
 **cron** ejeccuta de forma períodica  líneas del archivo crontab. Especifica codificado períodos o fechas y hace correr una ruta usuario línea de script
 **dpkg** dpkg -S shows to which package a file belongs autoremove or purge may follow. It shows conf files too.
@@ -17,7 +19,7 @@
 **free** shows how much memore there is left. See top and htop. 
 **groupadd mice** it will add a new group called **mice**  
 **last** shows a history of the users that have logged in, including system time when they logged in and out
-**locate looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes  
+**locate looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes. It is automatically wildcard powered, so locate LogBook will retrieve LoogBook.txt and LogBook.html 
 **ls** it will list files and directories at the current directory, but usually better to format the output as ls -alt or pipe it into **more** to get long output in page batches. 
 **mail** simple form to send emails from command line
 
@@ -27,7 +29,7 @@
 
 **ping** used in conjunction with a domain name, it sends a standard test message to check if the site is alive and, if so, how long it takes return communication.
   
-**ps -auxl** Lists active processes in a readable way
+**ps -auxl** Lists active processes in a readable way, some kind of list
 **pwd** print working directory. Knowing where we are
 **rm -rfv** removes recursively, in a forced way (no asking first) and provides verbose explanation
 **rmdir --ignore-fail-on-non-empty** removes directories even if not empty
@@ -44,7 +46,7 @@
 **whereis** looks for binaries and man pages. Output some more extensive than which
 **which** easy way to look for programs (binaries). Related to whereis
 **who** shows who is logged into the system  
-**wget** more powerful downloader. Supports http;https;ftp
+**wget** more powerful downloader. Supports http;https;ftp. Big advantage over downloading from a web page and right clicking the link is that using wget and pasting the url to the file at a point of the directory tree we already have the downloaded file in the location that we prefer
 
 
 
