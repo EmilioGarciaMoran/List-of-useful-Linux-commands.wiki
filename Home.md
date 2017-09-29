@@ -47,11 +47,15 @@
 
 **last** shows a history of the users that have logged in, including system time when they logged in and out
 
+**ldd** path to a program shows the dependencies and shared libraries
 
-**locate** looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes. It is automatically wildcard powered, so locate LogBook will retrieve LoogBook.txt and LogBook.html 
+
+**locate** looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes. It is automatically wildcard powered, so locate LogBook will retrieve LoogBook.txt and LogBook.html locate PAROFFILEDIRECTORYNAME | xargs grep 'DESIREDCONTENT' will find if a string is in any file meeting the locate criteria. First part of pipe will accept find results too. 
 
 
 **ls** it will list files and directories at the current directory, but usually better to format the output as ls -alt or pipe it into **more** to get long output in page batches. Usage as ls -alth much convenient, especially the -h switch enables to show the 'human readable' (K,M,Gb) size of files. 
+
+**lscpu** shows the architecture of processors in our machine /virtual machine. Useful to set parameters about number of threads to run a demanding command like bwa mem -t
 
 
 **mail** simple form to send emails from command line
@@ -62,7 +66,7 @@
 
 **ping** used in conjunction with a domain name, it sends a standard test message to check if the site is alive and, if so, how long it takes return communication.
   
-**ps -auxl** Lists active processes in a readable way, some kind of list
+**ps -aux** Lists active processes in a readable way, some kind of list **ps-auxf** is kind of a tree. The number of process shown is useful to be used with **kill** to stop a process. 
 
 **pwd** print working directory. Knowing where we are
 
