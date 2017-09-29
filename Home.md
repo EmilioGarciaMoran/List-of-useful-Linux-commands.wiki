@@ -1,19 +1,38 @@
 # Welcome to the List-of-useful-Linux-commands wiki!
 #In alphabetical order
 **alias** without arguments lists current replacements. alias original='new string'. Makes frequent long commands easier.
-**alien** converst between .rpm and .deb packages to share programs between red hat and debian ubunto. alien -r provides the other way conversion
 
-**adduser sbdy** it will create sbdy as new user 
+
+**alien** converts between .rpm and .deb packages to share programs between red hat and debian ubunto. alien -r provides the other way conversion
+
+
+**adduser sbdy** it will create sbdy as new user
+
+ 
 **apt-get install remove autoremove purge** installs a package, or removes with dependencies but conf files need purging
 
 **apropos** shows the entrances of man for the key term passed as argument to apropos command
+
+
 **cat** provides to the output the contents of a file. Related to **tac**
 
 
 **cal** prints an ASCII calendar of the current month if no arguments are provided.
+
+
 **cron** ejeccuta de forma períodica  líneas del archivo crontab. Especifica codificado períodos o fechas y hace correr una ruta usuario línea de script
+
+
 **dpkg** dpkg -S shows to which package a file belongs autoremove or purge may follow. It shows conf files too.
+
+
 **du** disk usage. Shows which directories or files take the disk space. It can be piped to sort by size. 
+
+**echo** returns what whe pass to the standard output. Useful to emit messages across the execution of bash script or, most importantly, to get the content of enviroment variables, like echo $HOME or echo $JAVA_HOME
+
+**env** shows environment variables. It can be a lengthy list, consider env | grep 'MY_DESIRED_VARIABLE_OR_PART'
+
+
 ** find** Find files -type f or directories -type f, recursively from current location. Specify search start point as appropriate as find / -iname '*.mp3'. Option -iname looks for name as specified. -ctime 7 searches for 7 days before. 
 **finger** provides  information  on all users or a specific user if passed as parameter. Useful as finger -s or finger -l user. finger -p hides information in .plan .project and .pgp
 
@@ -27,8 +46,12 @@
 **last** shows a history of the users that have logged in, including system time when they logged in and out
 
 
-**locate looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes. It is automatically wildcard powered, so locate LogBook will retrieve LoogBook.txt and LogBook.html 
-**ls** it will list files and directories at the current directory, but usually better to format the output as ls -alt or pipe it into **more** to get long output in page batches. 
+**locate** looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes. It is automatically wildcard powered, so locate LogBook will retrieve LoogBook.txt and LogBook.html 
+
+
+**ls** it will list files and directories at the current directory, but usually better to format the output as ls -alt or pipe it into **more** to get long output in page batches. Usage as ls -alth much convenient, especially the -h switch enables to show the 'human readable' (K,M,Gb) size of files. 
+
+
 **mail** simple form to send emails from command line
 
 **mount** lists all mounted devices, useful to access USB memories
@@ -38,15 +61,27 @@
 **ping** used in conjunction with a domain name, it sends a standard test message to check if the site is alive and, if so, how long it takes return communication.
   
 **ps -auxl** Lists active processes in a readable way, some kind of list
+
 **pwd** print working directory. Knowing where we are
+
 **rm -rfv** removes recursively, in a forced way (no asking first) and provides verbose explanation
+
+
 **rmdir --ignore-fail-on-non-empty** removes directories even if not empty
+
+
 **scp** copies files between machines. See ssh. 
-**sed** standard editor of text files from command line. Works with regexp. 
+
+
+**sed** standard editor of text files from command line. Works with regexp.
+
+ 
 **sftp** protocol to transfer files between machines. See ssh
 **ssh** it  means secure  shell, access gate to remote execution of commands. See scp, sftp. Session ends by exit, logout or ctrl+d
 **tac** provides the contents of a file in reverse order
 **top** lists active processes by top priority, showing memory and cpu usage. 
+
+
 **userdel nobdy** it will delete user nobdy  
 **usermod** it may change a user profile in various ways,as for example in order to set an expiry date of the account or cause it to get locked, change the account name.......
 **whatis** provides a one line description of a command
