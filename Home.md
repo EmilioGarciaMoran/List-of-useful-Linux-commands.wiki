@@ -16,9 +16,17 @@
 **du** disk usage. Shows which directories or files take the disk space. It can be piped to sort by size. 
 ** find** Find files -type f or directories -type f, recursively from current location. Specify search start point as appropriate as find / -iname '*.mp3'. Option -iname looks for name as specified. -ctime 7 searches for 7 days before. 
 **finger** provides  information  on all users or a specific user if passed as parameter. Useful as finger -s or finger -l user. finger -p hides information in .plan .project and .pgp
+
+
 **free** shows how much memore there is left. See top and htop. 
+
+
 **groupadd mice** it will add a new group called **mice**  
+
+
 **last** shows a history of the users that have logged in, including system time when they logged in and out
+
+
 **locate looks for a file in an indexed database. Search is fast but it may require an updatedb command to avoid missing recent changes. It is automatically wildcard powered, so locate LogBook will retrieve LoogBook.txt and LogBook.html 
 **ls** it will list files and directories at the current directory, but usually better to format the output as ls -alt or pipe it into **more** to get long output in page batches. 
 **mail** simple form to send emails from command line
